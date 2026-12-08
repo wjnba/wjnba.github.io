@@ -65,7 +65,7 @@
   </url>
   
   <url>
-    <loc>https://www.wjnba.top/collections/index.html</loc>
+    <loc>https://www.wjnba.top/categories/index.html</loc>
     
     <lastmod>2026-12-08</lastmod>
     
@@ -74,7 +74,7 @@
   </url>
   
   <url>
-    <loc>https://www.wjnba.top/comments/index.html</loc>
+    <loc>https://www.wjnba.top/collections/index.html</loc>
     
     <lastmod>2026-12-08</lastmod>
     
@@ -92,7 +92,7 @@
   </url>
   
   <url>
-    <loc>https://www.wjnba.top/categories/index.html</loc>
+    <loc>https://www.wjnba.top/comments/index.html</loc>
     
     <lastmod>2026-12-08</lastmod>
     
@@ -219,15 +219,6 @@
   
   <url>
     <loc>https://www.wjnba.top/articles/20221017049c5fd3d635.html</loc>
-    
-    <lastmod>2026-12-08</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://www.wjnba.top/articles/202209230927269e2d81.html</loc>
     
     <lastmod>2026-12-08</lastmod>
     
@@ -425,7 +416,7 @@
   </url>
   
   <url>
-    <loc>https://www.wjnba.top/Gallery/index.html</loc>
+    <loc>https://www.wjnba.top/articles/202209230927269e2d81.html</loc>
     
     <lastmod>2026-12-08</lastmod>
     
@@ -434,7 +425,16 @@
   </url>
   
   <url>
-    <loc>https://www.wjnba.top/Gallery/wallpaper/index.html</loc>
+    <loc>https://www.wjnba.top/404.html</loc>
+    
+    <lastmod>2026-12-08</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://www.wjnba.top/Gallery/index.html</loc>
     
     <lastmod>2026-12-08</lastmod>
     
@@ -452,7 +452,7 @@
   </url>
   
   <url>
-    <loc>https://www.wjnba.top/404.html</loc>
+    <loc>https://www.wjnba.top/Gallery/wallpaper/index.html</loc>
     
     <lastmod>2026-12-08</lastmod>
     
@@ -547,27 +547,6 @@
   </url>
   
   <url>
-    <loc>https://www.wjnba.top/tags/vue/</loc>
-    <lastmod>2026-12-08</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.2</priority>
-  </url>
-  
-  <url>
-    <loc>https://www.wjnba.top/tags/excel/</loc>
-    <lastmod>2026-12-08</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.2</priority>
-  </url>
-  
-  <url>
-    <loc>https://www.wjnba.top/tags/xlsx/</loc>
-    <lastmod>2026-12-08</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.2</priority>
-  </url>
-  
-  <url>
     <loc>https://www.wjnba.top/tags/%E8%BD%AF%E4%BB%B6%E7%A0%B4%E8%A7%A3/</loc>
     <lastmod>2026-12-08</lastmod>
     <changefreq>weekly</changefreq>
@@ -583,6 +562,27 @@
   
   <url>
     <loc>https://www.wjnba.top/tags/%E6%80%9D%E7%BB%B4%E5%AF%BC%E5%9B%BE%E5%B7%A5%E5%85%B7/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.2</priority>
+  </url>
+  
+  <url>
+    <loc>https://www.wjnba.top/tags/vue/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.2</priority>
+  </url>
+  
+  <url>
+    <loc>https://www.wjnba.top/tags/excel/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.2</priority>
+  </url>
+  
+  <url>
+    <loc>https://www.wjnba.top/tags/xlsx/</loc>
     <lastmod>2026-12-08</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>
@@ -710,14 +710,14 @@
   </url>
   
   <url>
-    <loc>https://www.wjnba.top/categories/vue%E6%8F%92%E4%BB%B6/</loc>
+    <loc>https://www.wjnba.top/categories/%E8%BD%AF%E4%BB%B6%E7%A0%B4%E8%A7%A3/</loc>
     <lastmod>2026-12-08</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>
   </url>
   
   <url>
-    <loc>https://www.wjnba.top/categories/%E8%BD%AF%E4%BB%B6%E7%A0%B4%E8%A7%A3/</loc>
+    <loc>https://www.wjnba.top/categories/vue%E6%8F%92%E4%BB%B6/</loc>
     <lastmod>2026-12-08</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>
